@@ -1,0 +1,34 @@
+{
+  "info": {
+    "_postman_id": "8a5688ab-8d77-40de-adea-303789ffb71a",
+    "name": "ExpressJSTest",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54689236",
+    "_collection_link": "https://go.postman.co/collection/54689236-8a5688ab-8d77-40de-adea-303789ffb71a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "API Get Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    },
+    {
+      "name": "Hello World POST Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "localhost:3000",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000"
+        }
+      },
+      "response": []
+    }
+  ]
+}

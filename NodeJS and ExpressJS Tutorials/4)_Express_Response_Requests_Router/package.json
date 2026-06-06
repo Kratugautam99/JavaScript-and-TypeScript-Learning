@@ -1,0 +1,16 @@
+{
+  "name": "4)_express_response_requests_router",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Response_Requests_Router.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
