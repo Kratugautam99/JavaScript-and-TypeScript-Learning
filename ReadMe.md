@@ -17,14 +17,15 @@ This Repository is designed as a comprehensive learning hub for modern web devel
 ---
 
 ## 📚 Table of Contents
-- [About This Repository](#about-this-repository)
+- [ℹ️ About This Repository](#about-this-repository)
 - [📁 Directory Structure](#-directory-structure)
-- [🖼️ Featured Projects (Showcase)](#️-featured-projects-showcase)
+- [🖼️ Featured Projects](#️-featured-projects-showcase)
 - [🛠️ Technologies & Tools](#️-technologies--tools)
 - [🚀 How to Set Up](#-how-to-set-up)
-  - [JavaScript Basics](#javascript-basics)
+  - [JavaScript](#javascript)
   - [TypeScript](#typescript)
-  - [Node.js & Express.js](#nodejs--expressjs)
+  - [Node.js](#nodejs)
+  - [Express.js](#express.js)
   - [React.js](#reactjs)
   - [Next.js](#nextjs)
 - [🤝 Contributing](#-contributing)
@@ -236,7 +237,7 @@ Classic todo application with local storage persistence.
 
 ## 🚀 How to Set Up
 
-### JavaScript Basics
+### JavaScript 
 1. Clone the repo and navigate to `JavaScript Tutorials/`.
 2. Open `0)_Boilerplate_Index_Testing.html` in a browser.
 3. Run JavaScript files using Node.js: `node filename.js` (e.g., `node 1)_Variables_and_DataTypes.js`).
@@ -252,7 +253,15 @@ npx tsc
 node dist/yourfile.js
 ```
 
-### Node.js & Express.js
+### Node.js
+```bash
+cd "NodeJS and ExpressJS Tutorials/1)_CommonJS_vs_EcmaScript_[ES]/"
+npm install
+node index.js   # or nodemon
+```
+
+<a id="express.js"/>
+### Express.js
 ```bash
 cd "NodeJS and ExpressJS Tutorials/3)_ExpressJS_Module_Basics/"
 npm install
