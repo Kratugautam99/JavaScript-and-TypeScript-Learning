@@ -2,7 +2,7 @@
 
 ---
 
-This repository is designed as a comprehensive learning hub for modern web development, covering both JavaScript and TypeScript along with their practical applications in frameworks and libraries. Its structure reflects a progression from fundamentals to advanced topics, making it suitable for learners who want to build a strong foundation and then move into real-world projects.
+This Repository is designed as a comprehensive learning hub for modern web development, covering both JavaScript and TypeScript along with their practical applications in frameworks and libraries. Its structure reflects a progression from fundamentals to advanced topics, making it suitable for learners who want to build a strong foundation and then move into real-world projects.
 
 ---
 
@@ -293,14 +293,15 @@ Contributions are welcome! You can:
 
 ## 📜 Conclusion
 
-This repository is a living document of my journey from a JavaScript beginner to a full‑stack developer comfortable with TypeScript, React, Next.js, Node.js, and Express. Every line of code is written with learning in mind – mistakes, comments, and all.
+This Repository is a living document of my journey from a JavaScript beginner to a full‑stack developer comfortable with TypeScript, React, Next.js, Node.js, and Express. Every line of code is written with learning in mind – mistakes, comments, and all.
 
 Feel free to use these resources for your own learning, reference in your projects, or as a teaching aid. **Star ⭐ the repo** if you find it helpful, and don’t hesitate to reach out with questions.
 
 ---
 
 <div align="center">
-  <sub>Built with ☕ and 🧠 by a Kratu Gautam. Keep learning, keep building!</sub>
+  <sub>Built with ☕ and 🧠 by Kratu Gautam. Keep learning, keep building!</sub>
+  <br/>
   <br/>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=yourusername.JavaScript-and-TypeScript-Learning" alt="visitors" />
 </div>
