@@ -340,11 +340,11 @@ Classic todo application with local storage persistence.
 | **Languages**      | JavaScript (ES6+), TypeScript                                                                   |
 | **Frontend**       | React (Hooks, Context, Router, Redux), Next.js (App Router, SSR/SSG/ISR, API Routes, Middleware) |
 | **Backend**        | Node.js, Express.js, MongoDB, Mongoose                                                          |
-| **Authentication** | NextAuth.js (OAuth2.0 – Google, GitHub), custom JWT                                              |
+| **Authentication** | NextAuth.js (OAuth2.0 – Google, GitHub), Custom JWT                                              |
 | **Payments**       | Razorpay                                                                                        |
-| **Styling**        | Tailwind CSS, CSS Modules, vanilla CSS                                                          |
+| **Styling**        | Tailwind CSS, CSS Modules, Vanilla CSS                                                          |
 | **State Management**| React useState/useReducer, Context API, Redux                                                   |
-| **Dev Tools**      | ESLint, Prettier, Git, npm, pnpm, bun, yarn                                                                |
+| **Dev Tools**      | ESLint, Prettier, Git, NPM, PNPM, Bun, Yarn                                                                |
 
 ---
 
