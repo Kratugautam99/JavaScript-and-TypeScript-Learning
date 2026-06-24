@@ -160,13 +160,31 @@ JavaScript-and-TypeScript-Learning/
 A lightning‑fast URL shortener built with Next.js, MongoDB, and Tailwind CSS.  
 **Features:** custom short codes, copy to clipboard, redirect tracking, modern dark/cyan theme.
 
-| Main Page | Shorten Input | 
-|-----------|---------------|
-| ![BitBreaks Main](Demonstration/BitBreaks-MainPage.png) | ![Input](Demonstration/BitBreaks-URLShortenInputPage.png) | 
+<p align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="Demonstration/BitBreaks-MainPage.png" style="width:500px;"/><br/>
+        <sub>Main Page</sub>
+      </td>
+      <td align="center">
+        <img src="Demonstration/BitBreaks-URLShortenInputPage.png" style="width:500px;"/><br/>
+        <sub>Shorten Input</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="Demonstration/BitBreaks-URLShortenSuccessPage.png" style="width:500px;"/><br/>
+        <sub>Success</sub>
+      </td>
+      <td align="center">
+        <img src="Demonstration/BitBreaks-URLTestingPage.png" style="width:500px;"/><br/>
+        <sub>Testing</sub>
+      </td>
+    </tr>
+  </table>
+</p>
 
-| Success | Testing |
-|--------|---------|
-| ![Success](Demonstration/BitBreaks-URLShortenSuccessPage.png) | ![Testing](Demonstration/BitBreaks-URLTestingPage.png) |
 
 
 ---
@@ -175,17 +193,41 @@ A lightning‑fast URL shortener built with Next.js, MongoDB, and Tailwind CSS.
 A creator funding platform where fans buy a “protein shake” (supports creators).  
 **Tech:** Next.js, NextAuth (Google OAuth), Razorpay payment gateway, MongoDB.
 
-| Upper Landing Page | Dashboard Page | 
-|---------------|------------------|
-| ![Upper](Demonstration/GetMeAProteinShake-UpperMainPage.png) | ![Dashboard](Demonstration/GetMeAProteinShake-DashboardPage.png) | 
+<p align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="Demonstration/GetMeAProteinShake-UpperMainPage.png" style="width:500px;"/><br/>
+        <sub>Upper Landing Page</sub>
+      </td>
+      <td align="center">
+        <img src="Demonstration/GetMeAProteinShake-DashboardPage.png" style="width:500px;"/><br/>
+        <sub>Dashboard Page</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="Demonstration/GetMeAProteinShake-LowerMainPage.png" style="width:500px;"/><br/>
+        <sub>Lower Landing Page</sub>
+      </td>
+      <td align="center">
+        <img src="Demonstration/GetMeAProteinShake-OfficialUserPage.png" style="width:500px;"/><br/>
+        <sub>Official User Page</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="Demonstration/GetMeAProteinShake-GoogleOAuth2.0.png" style="width:500px;"/><br/>
+        <sub>OAuth Integration</sub>
+      </td>
+      <td align="center">
+        <img src="Demonstration/GetMeAProteinShake-RazorPayPage.png" style="width:500px;"/><br/>
+        <sub>Razorpay Integration</sub>
+      </td>
+    </tr>
+  </table>
+</p>
 
-| Lower Landing Page | Official User Page | 
-|-----------|----------|
-| ![Lower](Demonstration/GetMeAProteinShake-LowerMainPage.png) | ![User Page](Demonstration/GetMeAProteinShake-OfficialUserPage.png) |  
-
-| OAuth Integration | Razorpay Integration |
-| -----------|--------------|
-| ![OAuth](Demonstration/GetMeAProteinShake-GoogleOAuth2.0.png) | ![Payment](Demonstration/GetMeAProteinShake-RazorPayPage.png) |
 
 ---
 
@@ -193,13 +235,27 @@ A creator funding platform where fans buy a “protein shake” (supports creato
 Create a personal page with all your important links – similar to LinkTree.  
 **Tech:** Next.js, MongoDB, dynamic routing.
 
-| Main Page | Handle Creation |
-|-----------|----------------|
-| ![Main](Demonstration/LinkRoot-MainPage.png) | ![Create](Demonstration/LinkRoot-HandleCreation.png) | 
+<p align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="Demonstration/LinkRoot-MainPage.png" alt="LinkRoot Main" style="width:500px;"/><br/>
+        <sub>Main Page</sub>
+      </td>
+      <td align="center">
+        <img src="Demonstration/LinkRoot-HandleCreation.png" alt="LinkRoot Handle Creation" style="width:500px;"/><br/>
+        <sub>Handle Creation</sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" colspan="2">
+        <img src="Demonstration/LinkRoot-OfficialHandlePage.png" alt="LinkRoot Official Handle Page" style="width:1000px;"/><br/>
+        <sub>Official Handle Page</sub>
+      </td>
+    </tr>
+  </table>
+</p>
 
-| Official Handle Page |
-|---------------|
-| ![Handle](Demonstration/LinkRoot-OfficialHandlePage.png) |
 
 ---
 
@@ -207,9 +263,21 @@ Create a personal page with all your important links – similar to LinkTree.
 A secure (client‑side) password manager with add/edit/delete and copy to clipboard.  
 **Tech:** React, localStorage, UUID.
 
-| Input Details | Saved Output |
-|---------------|--------------|
-| ![Input](Demonstration/PassDot-InputDetails.png) | ![Output](Demonstration/PassDot-OutputDetails.png) |
+<p align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="Demonstration/PassDot-InputDetails.png" alt="PassDot Input Details" style="width:500px;"/><br/>
+        <sub>Input Details</sub>
+      </td>
+      <td align="center">
+        <img src="Demonstration/PassDot-OutputDetails.png" alt="PassDot Output Details" style="width:500px;"/><br/>
+        <sub>Saved Output</sub>
+      </td>
+    </tr>
+  </table>
+</p>
+
 
 ---
 
@@ -217,7 +285,17 @@ A secure (client‑side) password manager with add/edit/delete and copy to clipb
 Classic todo application with local storage persistence.  
 **Tech:** React, Tailwind CSS.
 
-![uTask Full Page](Demonstration/uTask-FullPage.png)
+<p align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="Demonstration/uTask-FullPage.png" style="width:1000px;"/><br/>
+        <sub>uTask Full Page</sub>
+      </td>
+    </tr>
+  </table>
+</p>
+
 
 ---
 
