@@ -145,6 +145,8 @@ JavaScript-and-TypeScript-Learning/
 │   ├── package.json
 │   └── tsconfig.json
 │
+├── README.md (This File)
+|
 └── .gitignore
 ```
 
