@@ -25,7 +25,7 @@ This Repository is designed as a comprehensive learning hub for modern web devel
   - [JavaScript](#javascript)
   - [TypeScript](#typescript)
   - [Node.js](#nodejs)
-  - [Express.js](#express.js)
+  - [Express.js](#expressjs)
   - [React.js](#reactjs)
   - [Next.js](#nextjs)
 - [🤝 Contributing](#-contributing)
@@ -163,7 +163,7 @@ A lightning‑fast URL shortener built with Next.js, MongoDB, and Tailwind CSS.
 | ![BitBreaks Main](Demonstration/BitBreaks-MainPage.png) | ![Input](Demonstration/BitBreaks-URLShortenInputPage.png) | 
 
 | Success | Testing |
-| --------|---------|
+|--------|---------|
 | ![Success](Demonstration/BitBreaks-URLShortenSuccessPage.png) | ![Testing](Demonstration/BitBreaks-URLTestingPage.png) |
 
 
@@ -180,7 +180,6 @@ A creator funding platform where fans buy a “protein shake” (supports creato
 | Lower Landing Page | Official User Page | 
 |-----------|----------|
 | ![Lower](Demonstration/GetMeAProteinShake-LowerMainPage.png) | ![User Page](Demonstration/GetMeAProteinShake-OfficialUserPage.png) |  
-
 
 | OAuth Integration | Razorpay Integration |
 | -----------|--------------|
@@ -238,12 +237,14 @@ Classic todo application with local storage persistence.
 ## 🚀 How to Set Up
 
 ### JavaScript 
+
 1. Clone the repo and navigate to `JavaScript Tutorials/`.
 2. Open `0)_Boilerplate_Index_Testing.html` in a browser.
 3. Run JavaScript files using Node.js: `node filename.js` (e.g., `node 1)_Variables_and_DataTypes.js`).
 4. For DOM/event examples, open the corresponding `.html` file.
 
 ### TypeScript
+
 ```bash
 cd TypeScript\ Tutorials/
 npm install
@@ -254,14 +255,15 @@ node dist/yourfile.js
 ```
 
 ### Node.js
+
 ```bash
 cd "NodeJS and ExpressJS Tutorials/1)_CommonJS_vs_EcmaScript_[ES]/"
 npm install
 node index.js   # or nodemon
 ```
 
-<a id="express.js"/>
 ### Express.js
+
 ```bash
 cd "NodeJS and ExpressJS Tutorials/3)_ExpressJS_Module_Basics/"
 npm install
@@ -269,6 +271,7 @@ node index.js   # or nodemon
 ```
 
 ### React.js
+
 ```bash
 cd "ReactJS and NextJS Tutorials/1)_ReactJS_Components_Props_JSX"
 npm install
@@ -276,6 +279,7 @@ npm start
 ```
 
 ### Next.js
+
 ```bash
 cd "ReactJS and NextJS Tutorials/13)_NextJS_Server_Components_Static_Objects"
 npm install
