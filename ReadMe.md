@@ -164,22 +164,30 @@ A lightning‑fast URL shortener built with Next.js, MongoDB, and Tailwind CSS.
   <table>
     <tr>
       <td align="center">
-        <img src="Demonstration/BitBreaks-MainPage.png" style="width:500px;"/><br/>
-        <sub>Main Page</sub>
+        <img src="Demonstration/BitBreaks-MainPage.png" alt="BitBreaks Main" style="width:500px;"/><br/>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Main Page</sub></strong></figcaption>
+        </figure>
       </td>
       <td align="center">
-        <img src="Demonstration/BitBreaks-URLShortenInputPage.png" style="width:500px;"/><br/>
-        <sub>Shorten Input</sub>
+        <img src="Demonstration/BitBreaks-URLShortenInputPage.png" alt="BitBreaks Input" style="width:500px;"/><br/>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Shorten Input</sub></strong></figcaption>
+        </figure>
       </td>
     </tr>
     <tr>
       <td align="center">
-        <img src="Demonstration/BitBreaks-URLShortenSuccessPage.png" style="width:500px;"/><br/>
-        <sub>Success</sub>
+        <img src="Demonstration/BitBreaks-URLShortenSuccessPage.png" alt="BitBreaks Success" style="width:500px;"/><br/>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Success</sub></strong></figcaption>
+        </figure>
       </td>
       <td align="center">
-        <img src="Demonstration/BitBreaks-URLTestingPage.png" style="width:500px;"/><br/>
-        <sub>Testing</sub>
+        <img src="Demonstration/BitBreaks-URLTestingPage.png" alt="BitBreaks Testing" style="width:500px;"/><br/>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Testing</sub></strong></figcaption>
+        </figure>
       </td>
     </tr>
   </table>
@@ -197,37 +205,48 @@ A creator funding platform where fans buy a “protein shake” (supports creato
   <table>
     <tr>
       <td align="center">
-        <img src="Demonstration/GetMeAProteinShake-UpperMainPage.png" style="width:500px;"/><br/>
-        <sub>Upper Landing Page</sub>
+        <img src="Demonstration/GetMeAProteinShake-UpperMainPage.png" alt="Upper Landing Page" style="width:500px;"/><br/>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Upper Landing Page</sub></strong></figcaption>
+        </figure>
       </td>
       <td align="center">
-        <img src="Demonstration/GetMeAProteinShake-DashboardPage.png" style="width:500px;"/><br/>
-        <sub>Dashboard Page</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center">
-        <img src="Demonstration/GetMeAProteinShake-LowerMainPage.png" style="width:500px;"/><br/>
-        <sub>Lower Landing Page</sub>
-      </td>
-      <td align="center">
-        <img src="Demonstration/GetMeAProteinShake-OfficialUserPage.png" style="width:500px;"/><br/>
-        <sub>Official User Page</sub>
+        <img src="Demonstration/GetMeAProteinShake-DashboardPage.png" alt="Dashboard Page" style="width:500px;"/><br/>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Dashboard Page</sub></strong></figcaption>
+        </figure>
       </td>
     </tr>
     <tr>
       <td align="center">
-        <img src="Demonstration/GetMeAProteinShake-GoogleOAuth2.0.png" style="width:500px;"/><br/>
-        <sub>OAuth Integration</sub>
+        <img src="Demonstration/GetMeAProteinShake-LowerMainPage.png" alt="Lower Landing Page" style="width:500px;"/><br/>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Lower Landing Page</sub></strong></figcaption>
+        </figure>
       </td>
       <td align="center">
-        <img src="Demonstration/GetMeAProteinShake-RazorPayPage.png" style="width:500px;"/><br/>
-        <sub>Razorpay Integration</sub>
+        <img src="Demonstration/GetMeAProteinShake-OfficialUserPage.png" alt="Official User Page" style="width:500px;"/><br/>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Official User Page</sub></strong></figcaption>
+        </figure>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="Demonstration/GetMeAProteinShake-GoogleOAuth2.0.png" alt="OAuth Integration" style="width:500px;"/><br/>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>OAuth Integration</sub></strong></figcaption>
+        </figure>
+      </td>
+      <td align="center">
+        <img src="Demonstration/GetMeAProteinShake-RazorPayPage.png" alt="Razorpay Integration" style="width:500px;"/><br/>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Razorpay Integration</sub></strong></figcaption>
+        </figure>
       </td>
     </tr>
   </table>
 </p>
-
 
 ---
 
@@ -235,22 +254,29 @@ A creator funding platform where fans buy a “protein shake” (supports creato
 Create a personal page with all your important links – similar to LinkTree.  
 **Tech:** Next.js, MongoDB, dynamic routing.
 
+
 <p align="center">
   <table>
     <tr>
       <td align="center">
         <img src="Demonstration/LinkRoot-MainPage.png" alt="LinkRoot Main" style="width:500px;"/><br/>
-        <sub>Main Page</sub>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Main Page</sub></strong></figcaption>
+        </figure>
       </td>
       <td align="center">
         <img src="Demonstration/LinkRoot-HandleCreation.png" alt="LinkRoot Handle Creation" style="width:500px;"/><br/>
-        <sub>Handle Creation</sub>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Handle Creation</sub></strong></figcaption>
+        </figure>
       </td>
     </tr>
     <tr>
       <td align="center" colspan="2">
         <img src="Demonstration/LinkRoot-OfficialHandlePage.png" alt="LinkRoot Official Handle Page" style="width:1000px;"/><br/>
-        <sub>Official Handle Page</sub>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Official Handle Page</sub></strong></figcaption>
+        </figure>
       </td>
     </tr>
   </table>
@@ -263,16 +289,21 @@ Create a personal page with all your important links – similar to LinkTree.
 A secure (client‑side) password manager with add/edit/delete and copy to clipboard.  
 **Tech:** React, localStorage, UUID.
 
+
 <p align="center">
   <table>
     <tr>
       <td align="center">
         <img src="Demonstration/PassDot-InputDetails.png" alt="PassDot Input Details" style="width:500px;"/><br/>
-        <sub>Input Details</sub>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Input Details</sub></strong></figcaption>
+        </figure>
       </td>
       <td align="center">
         <img src="Demonstration/PassDot-OutputDetails.png" alt="PassDot Output Details" style="width:500px;"/><br/>
-        <sub>Saved Output</sub>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>Saved Output</sub></strong></figcaption>
+        </figure>
       </td>
     </tr>
   </table>
@@ -285,12 +316,15 @@ A secure (client‑side) password manager with add/edit/delete and copy to clipb
 Classic todo application with local storage persistence.  
 **Tech:** React, Tailwind CSS.
 
+
 <p align="center">
   <table>
     <tr>
       <td align="center">
         <img src="Demonstration/uTask-FullPage.png" style="width:1000px;"/><br/>
-        <sub>uTask Full Page</sub>
+        <figure style="margin:0;">
+          <figcaption><strong><sub>uTask Full Page</sub></strong></figcaption>
+        </figure>
       </td>
     </tr>
   </table>
