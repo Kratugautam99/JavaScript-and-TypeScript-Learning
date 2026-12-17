@@ -29,6 +29,7 @@ This Repository is designed as a comprehensive learning hub for modern web devel
   - [React.js](#reactjs)
   - [Next.js](#nextjs)
 - [🤝 Contributing](#-contributing)
+- [©️ Certifications](#-certifications)
 - [📜 Conclusion](#-conclusion)
 
 ---
@@ -415,6 +416,16 @@ Contributions are welcome! You can:
 - Follow the existing folder structure.
 - Keep code clean and well‑commented.
 - Update this README if you add major features.
+
+---
+<a id="-certifications"><a>
+## ©️ Certifications
+
+### 🟨 JavaScript Programming
+![JavaScript Programming](https://raw.githubusercontent.com/Kratugautam99/Wisdom-Primary-Repo/main/Certifications/Images/JavaScript_Programming.png)
+
+### 🚀 ExpressJS Framework
+![ExpressJS Framework](https://raw.githubusercontent.com/Kratugautam99/Wisdom-Primary-Repo/main/Certifications/Images/ExpressJS_Framework.jpg)
 
 ---
 
